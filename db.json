@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "alan@gmail.com",
+      "password": "12345",
+      "token": "TOKEN123",
+      "profile": {
+        "name": "Alan Victor",
+        "idade": 16,
+        "escolaridade": "Ensino Médio Técnico em Desenvolvimento de Sistemas",
+        "profile_pic": "https://avatars.githubusercontent.com/u/198127017?v=4", 
+        "endereco": {
+          "rua": "Rua Francisco Gonçalves Fabricio",
+          "bairro": "Bateias",
+          "cidade": "Campo largo"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "email": "matheus@gmail.com",
+      "password": "654321",
+      "token": "TOKEN456",
+      "profile": {
+        "name": "Matheus Silla",
+        "idade": 16,
+        "escolaridade": "Ensino Médio Técnico em Desenvolvimento de Sistemas",
+        "profile_pic": "https://avatars.githubusercontent.com/u/205323664?v=4", 
+        "endereco": {
+          "rua": "Rod. Eng. Ângelo Lopes",
+          "bairro": "Bateias",
+          "cidade": "Campo largo"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "email": "kelvis@gmail.com",
+      "password": "abc123",
+      "token": "TOKEN789",
+      "profile": {
+        "name": "Kelvis Dobigenski",
+        "idade": 16,
+        "escolaridade": "Ensino Médio Técnico em Desenvolvimento de Sistemas",
+        "profile_pic": "https://avatars.githubusercontent.com/u/205324759?v=4", 
+        "endereco": {
+          "rua": "Rua Francisco Gonçalves Fabricio",
+          "bairro": "Bateias",
+          "cidade": "Campo largo"
+        }
+      }
+    }
+  ]
+}

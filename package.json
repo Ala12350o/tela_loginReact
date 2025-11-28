@@ -16,7 +16,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "api": "json-server --watch db.json --port 3001",
+    "dev": "concurrently \"npm start\" \"npm run api\""
   },
   "eslintConfig": {
     "extends": [
@@ -35,5 +37,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "axios": "^1.13.2",
+    "concurrently": "^9.2.1",
+    "react-google-recaptcha": "^3.1.0",
+    "react-router-dom": "^7.9.6"
   }
 }
