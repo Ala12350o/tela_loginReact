@@ -9,10 +9,10 @@ function App() {
   return (
     <Router>
       <Routes>
-        {/* Rota inicial para o login */}
+      
         <Route path="/" element={<Login />} />
         
-        {/* Rotas protegidas */}
+       
         <Route 
           path="/profile" 
           element={
@@ -22,7 +22,7 @@ function App() {
           } 
         />
         
-        {/* Rota 404 de fallback */}
+        
         <Route path="*" element={<h1>404 - Página Não Encontrada</h1>} />
       </Routes>
     </Router>

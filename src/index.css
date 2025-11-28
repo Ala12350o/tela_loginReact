@@ -1,4 +1,4 @@
-/* src/index.css */
+
 
 body {
   margin: 0;
@@ -8,7 +8,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   
-  /* Estilo Dark Mode */
+
   background-color: #1e1e1e; 
   color: #f0f0f0; 
   display: flex;
@@ -22,7 +22,7 @@ code {
     monospace;
 }
 
-/* Estilos gerais para botões e inputs */
+
 button {
   cursor: pointer;
   border: none;
@@ -36,11 +36,11 @@ button:hover {
   opacity: 0.9;
 }
 
-/* --- Estilos de Layout e Componentes --- */
 
-/* Containers de Formulário e Perfil */
+
+
 .form-container, .profile-container {
-    background-color: #2c2c2c; /* Fundo do card */
+    background-color: #2c2c2c; 
     padding: 30px;
     border-radius: 8px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
@@ -52,7 +52,7 @@ button:hover {
     max-width: 550px;
 }
 
-/* Grupos de Input */
+
 .input-group {
     margin-bottom: 20px;
 }
@@ -81,7 +81,7 @@ button:hover {
     outline: none;
 }
 
-/* Mensagens */
+
 .error-message {
     color: #ff6b6b;
     background-color: #442121;
@@ -96,7 +96,7 @@ button:hover {
     color: #90ee90;
 }
 
-/* Botões */
+
 .btn-success {
     background-color: #4CAF50; 
     color: white;
@@ -112,7 +112,7 @@ button:hover {
     float: right; 
 }
 
-/* Estilos de Perfil */
+
 .divider {
     border: 0;
     height: 1px;
@@ -133,7 +133,7 @@ button:hover {
     border-radius: 4px;
 }
 
-/* Recaptcha (ajusta o alinhamento dentro do form) */
+
 .recaptcha-group {
     display: flex;
     justify-content: center;
@@ -141,14 +141,14 @@ button:hover {
     margin-bottom: 25px;
 }
 
-/* --- NOVOS ESTILOS PARA FOTO DE PERFIL --- */
+
 .profile-picture {
     width: 120px;
     height: 120px;
-    border-radius: 50%; /* Deixa a imagem redonda */
-    object-fit: cover; /* Garante que a imagem preencha o círculo */
+    border-radius: 50%; 
+    object-fit: cover; 
     margin-bottom: 20px;
-    border: 4px solid #4a90e2; /* Borda destacada */
+    border: 4px solid #4a90e2; 
 }
 
 .profile-header {

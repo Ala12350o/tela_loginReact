@@ -43,13 +43,13 @@ function Profile() {
   if (error) return <p className="error-message">{error}</p>;
   if (!userProfile) return <p className="info-message">Nenhum perfil encontrado.</p>;
 
-  // DESESTRUTURANDO O NOVO CAMPO profile_pic
+ 
   const { name, idade, escolaridade, endereco, profile_pic } = userProfile;
 
   return (
     <div className="profile-container">
       
-      {/* NOVO HEADER COM FOTO DE PERFIL */}
+      {}
       <div className="profile-header">
         {profile_pic && (
           <img 

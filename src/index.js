@@ -11,4 +11,3 @@ root.render(
   </React.StrictMode>
 );
 
-// reportWebVitals() removido para evitar o erro 'not defined'
